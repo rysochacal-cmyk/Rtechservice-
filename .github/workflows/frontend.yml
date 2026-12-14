@@ -15,8 +15,11 @@ jobs:
         working-directory: frontend
 
     steps:
-      - name: Récupérer le code
+            - name: Récupérer le code
         uses: actions/checkout@v4
+        with:
+          ref: main
+        
 
       - name: Installer Node.js
         uses: actions/setup-node@v4
